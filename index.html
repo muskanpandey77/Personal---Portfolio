@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskan Kumari | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">MK<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero section">
+        <div class="hero-content reveal">
+            <h4>Hello, World! I am</h4>
+            <h1>Muskan Kumari</h1>
+            <h3>And I'm a <span class="typing-text"></span><span class="cursor">&nbsp;</span></h3>
+            <p>A passionate BCA student (2024-2028) specializing in creating beautiful frontend web experiences and extracting meaningful stories from data.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <a href="Muskan_Kumari_CV.pdf" download="Muskan_Kumari_CV.pdf" class="btn btn-secondary">Download CV <i class="fas fa-download"></i></a>
+            </div>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="hero-img reveal">
+            <div class="img-box">
+                <img src="muskan.jpeg" alt="Muskan Kumari Profile">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about section">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+        <div class="about-content reveal">
+            <div class="about-text">
+                <h3>BCA Student & Frontend Developer</h3>
+                <p>Hello! I'm Muskan Kumari, currently pursuing my Bachelor of Computer Applications (BCA) for the batch of 2024 - 2028. I am a detail-oriented developer with a strong passion for designing intuitive user interfaces and working with data.</p>
+                <p>I specialize in frontend web development and data analytics. Whether I am fetching APIs to build interactive web apps or cleaning student datasets to visualize academic trends, my goal is always to build clean, functional, and user-centric projects.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-text">Major Projects<br>Completed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-text">Core<br>Domains</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills section">
+        <h2 class="section-title reveal">My <span>Domains & Skills</span></h2>
+        <div class="skills-grid reveal">
+            <div class="skill-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Frontend Development</h3>
+                <p>Crafting responsive, accessible, and visually appealing user interfaces for the modern web.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML, CSS & JS</h3>
+                <p>Deep understanding of DOM manipulation, CSS Grid/Flexbox, and ES6+ JavaScript features.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-chart-pie"></i>
+                <h3>Data Analytics</h3>
+                <p>Transforming raw datasets into actionable insights using modern analytical methodologies.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python & Pandas</h3>
+                <p>Utilizing Python for data cleaning, preprocessing, and exploratory data analysis (EDA).</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Data Visualization</h3>
+                <p>Creating clear and interactive charts using libraries like Matplotlib and Seaborn.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-github"></i>
+                <h3>Git & GitHub</h3>
+                <p>Managing project versions, code tracking, and maintaining clean repositories.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section">
+        <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+        <div class="project-grid reveal">
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Movie Info Fetcher">
+                </div>
+                <div class="project-info">
+                    <h3>Movie Info Fetcher</h3>
+                    <p>A dynamic web application that connects to a public API to fetch and display real-time movie details, ratings, cast, and posters based on user search queries.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span><span>REST API</span><span>HTML/CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/muskanpandey77/Movie-info-fetcher" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Student Data EDA">
+                </div>
+                <div class="project-info">
+                    <h3>Student Performance EDA</h3>
+                    <p>Conducted extensive Exploratory Data Analysis on student datasets to identify hidden trends and the various factors influencing academic performance and success rates.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Pandas</span><span>Data Cleaning</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/muskanpandey77/codealpha_tasks/tree/main/CodeAlpha_EDA_Project" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Data Visualization Dashboard">
+                </div>
+                <div class="project-info">
+                    <h3>Data Visualization Dashboard</h3>
+                    <p>Designed comprehensive visual reports representing complex dataset metrics using advanced charting techniques to make data highly digestible for non-technical users.</p>
+                    <div class="project-tech">
+                        <span>Matplotlib</span><span>Seaborn</span><span>Data Viz</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/muskanpandey77/codealpha_tasks/tree/main/CodeAlpha_Data_Visualization" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education section">
+        <h2 class="section-title reveal">My <span>Journey</span></h2>
+        <div class="timeline reveal">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2024 - 2028</div>
+                <div class="timeline-content">
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <h4>Currently Pursuing</h4>
+                    <p>Building a robust academic foundation with a strong focus on frontend web technologies, programming fundamentals, and data analytics.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Pre - 2024</div>
+                <div class="timeline-content">
+                    <h3>Higher Secondary Education</h3>
+                    <h4>Completed</h4>
+                    <p>Cultivated a foundational interest in mathematics and computer science, paving the way for my decision to pursue software development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section">
+        <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+        <div class="contact-container reveal">
+            <div class="contact-info">
+                <h3>Let's collaborate!</h3>
+                <p>Looking for a frontend developer or data enthusiast for your next project or internship? My inbox is always open.</p>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>muskan.kumari@example.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>India</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <input type="text" placeholder="Subject" required class="subject">
+                <textarea cols="30" rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">MK<span>.</span></div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Muskan Kumari. All Rights Reserved. Built with HTML, CSS & JS.</p>
+        </div>
+    </footer>
+
+    <a href="#home" class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
